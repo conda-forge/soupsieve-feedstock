@@ -1,4 +1,4 @@
-{% set version = "4.1.5" %}
+{% set version = "4.1.6" %}
 
 package:
   name: soupsieve
@@ -6,7 +6,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/s/soupsieve/soupsieve-{{ version }}.tar.gz
-  sha256: ecf116ecab8a6e45683751760e7b0808a830695ee0323ccb297bb25cb2f40646
+  sha256: 7bf8e1f92ffd3fffa5ed6e6bea5522ffebb7ea54e1d50e53552f3f5973bd6290
 
 build:
   number: 0
